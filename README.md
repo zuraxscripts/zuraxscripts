@@ -6,7 +6,7 @@ I'm an **18-year-old computer enthusiast** and a passionate self-taught **backen
 I specialize in backend development, with a strong focus on game development and server management. Here's a bit more about what I do:  
 
 - :video_game: **FiveM Development:** I actively create and optimize resources for FiveM servers, including frameworks like ESX and QB(X).
-- :computer: **Programming Languages:** [`Lua`](https://lua.org), [`Python`](https://python.org), [`C++`](https://cplusplus.com/), [`Java`](https://www.java.com/en/)  
+- :computer: **Programming Languages:** [`Lua`](https://lua.org), [`Python`](https://python.org), [`C++`](https://cplusplus.com/), [`JavaScript`](https://nodejs.org/),  
 - 🧰 **Frameworks & Tools:** Focused on open-source software, database design, and server-side optimization.  
 - :seedling: **Learning:** Continuously exploring new technologies, from AI enhancements for RolePlay servers to cloud services and modern frameworks.  
 
