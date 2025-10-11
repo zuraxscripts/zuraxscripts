@@ -21,8 +21,6 @@ I specialize in backend development, with a strong focus on game development and
 </table>  
 
 ### :speech_balloon: Get in Touch  
-If you’d like to collaborate, chat about open-source, or work together on FiveM projects, feel free to reach out!  
-- :bird: **Discord:** [ZXScripts](https://discord.gg/zxscripts)  
-- :globe_with_meridians: **Website:** [zuraxdev.space](https://zuraxdev.space)  
+If you’d like to collaborate, chat about open-source, or work together on FiveM projects, feel free to reach out!  zuraxdev#0000
 
 Thanks for visiting my profile! :rocket:  
