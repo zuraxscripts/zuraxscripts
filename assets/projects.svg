@@ -1,39 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="286" viewBox="0 0 420 286" role="img">
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .bar {transform-box:fill-box;transform-origin:bottom left;animation:up 1s ease-out both}
+ .lang {transform-box:fill-box;transform-origin:left center;animation:across 1.25s ease-out both}
+ @keyframes up {from{transform:scaleY(0)}to{transform:scaleY(1)}}
+ @keyframes across {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}</style>
 <title>Public projects</title>
-<rect x=".5" y=".5" width="419" height="285" rx="14" fill="#12161d" stroke="#313740"/>
+<rect x=".5" y=".5" width="419" height="285" rx="14" fill="#101010" stroke="#49301e"/>
 <rect x="21" y="21" width="4" height="17" rx="2" fill="#ff912e"/>
-<text x="34" y="36" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#f6f7fa">Public projects</text>
-<text x="398" y="35" text-anchor="end" font-family="monospace" font-size="12" font-weight="500" fill="#adb6c2">21 DEC 2026</text>
+<text x="34" y="36" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#fff0df">Public projects</text>
+<text x="398" y="35" text-anchor="end" font-family="monospace" font-size="12" font-weight="500" fill="#c5aa92">21 DEC 2026</text>
 <text x="21" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ff912e">13</text>
-<text x="21" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Repositories</text>
-<text x="155" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f6f7fa">4</text>
-<text x="155" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Stars</text>
-<text x="286" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f6f7fa">2</text>
-<text x="286" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Forks received</text>
-<rect x="21" y="117" width="378" height="1" rx="3" fill="#313740"/>
-<text x="21" y="143" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#adb6c2">Primary language by repository</text>
-<text x="21" y="164" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">HTML</text>
-<rect x="133" y="155" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="155" width="231" height="8" rx="4" fill="#ff8b23"/>
-<text x="398" y="164" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">4</text>
-<text x="21" y="184" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">Lua</text>
-<rect x="133" y="175" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="175" width="173" height="8" rx="4" fill="#ffb165"/>
-<text x="398" y="184" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">3</text>
-<text x="21" y="204" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">GLSL</text>
-<rect x="133" y="195" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="195" width="58" height="8" rx="4" fill="#ffcf93"/>
-<text x="398" y="204" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">1</text>
-<text x="21" y="224" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">JavaScript</text>
-<rect x="133" y="215" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="215" width="58" height="8" rx="4" fill="#9ab8d5"/>
-<text x="398" y="224" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">1</text>
-<text x="21" y="244" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">Python</text>
-<rect x="133" y="235" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="235" width="58" height="8" rx="4" fill="#8ca5c3"/>
-<text x="398" y="244" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">1</text>
-<text x="21" y="264" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#f6f7fa">TypeScript</text>
-<rect x="133" y="255" width="231" height="8" rx="4" fill="#282e37"/>
-<rect x="133" y="255" width="58" height="8" rx="4" fill="#768ba9"/>
-<text x="398" y="264" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#f6f7fa">1</text>
+<text x="21" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#c5aa92">Repositories</text>
+<text x="155" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff0df">4</text>
+<text x="155" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#c5aa92">Stars</text>
+<text x="286" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff0df">2</text>
+<text x="286" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#c5aa92">Forks received</text>
+<rect x="21" y="117" width="378" height="1" rx="3" fill="#49301e"/>
+<text x="21" y="143" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#c5aa92">Primary language by repository</text>
+<text x="21" y="164" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">HTML</text>
+<rect x="133" y="155" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:0ms"><rect x="133" y="155" width="231" height="8" rx="4" fill="#ff8b23"/></g>
+<text x="398" y="164" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">4</text>
+<text x="21" y="184" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">Lua</text>
+<rect x="133" y="175" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:95ms"><rect x="133" y="175" width="173" height="8" rx="4" fill="#ffb165"/></g>
+<text x="398" y="184" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">3</text>
+<text x="21" y="204" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">GLSL</text>
+<rect x="133" y="195" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:190ms"><rect x="133" y="195" width="58" height="8" rx="4" fill="#ffcf93"/></g>
+<text x="398" y="204" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">1</text>
+<text x="21" y="224" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">JavaScript</text>
+<rect x="133" y="215" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:285ms"><rect x="133" y="215" width="58" height="8" rx="4" fill="#ed7927"/></g>
+<text x="398" y="224" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">1</text>
+<text x="21" y="244" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">Python</text>
+<rect x="133" y="235" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:380ms"><rect x="133" y="235" width="58" height="8" rx="4" fill="#dc621b"/></g>
+<text x="398" y="244" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">1</text>
+<text x="21" y="264" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#fff0df">TypeScript</text>
+<rect x="133" y="255" width="231" height="8" rx="4" fill="#292019"/>
+<g class="lang" style="animation-delay:475ms"><rect x="133" y="255" width="58" height="8" rx="4" fill="#ba4f17"/></g>
+<text x="398" y="264" text-anchor="end" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#fff0df">1</text>
 </svg>
