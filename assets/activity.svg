@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="286" viewBox="0 0 420 286" role="img">
+<title>Commit history</title>
+<rect x=".5" y=".5" width="419" height="285" rx="14" fill="#12161d" stroke="#313740"/>
+<rect x="21" y="21" width="4" height="17" rx="2" fill="#ff912e"/>
+<text x="34" y="36" text-anchor="start" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#f6f7fa">Commit history</text>
+<text x="398" y="35" text-anchor="end" font-family="monospace" font-size="12" font-weight="500" fill="#adb6c2">12 MONTHS</text>
+<text x="21" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#ff912e">103</text>
+<text x="21" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Commits</text>
+<text x="155" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f6f7fa">20</text>
+<text x="155" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Active days</text>
+<text x="286" y="81" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f6f7fa">5d</text>
+<text x="286" y="101" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="500" fill="#adb6c2">Best streak</text>
+<rect x="21" y="117" width="378" height="1" rx="3" fill="#313740"/>
+<rect x="24" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<text x="34" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Jan</text>
+<rect x="56" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="56" y="230" width="20" height="9" rx="3" fill="#ee732a"/>
+<text x="66" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">6</text>
+<text x="66" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Feb</text>
+<rect x="88" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="88" y="235" width="20" height="4" rx="3" fill="#ee732a"/>
+<text x="98" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">1</text>
+<text x="98" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Mar</text>
+<rect x="120" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="120" y="159" width="20" height="80" rx="3" fill="#ff912e"/>
+<text x="130" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">55</text>
+<text x="130" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Apr</text>
+<rect x="152" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="152" y="235" width="20" height="4" rx="3" fill="#ee732a"/>
+<text x="162" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">2</text>
+<text x="162" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">May</text>
+<rect x="184" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="184" y="207" width="20" height="32" rx="3" fill="#ee732a"/>
+<text x="194" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">22</text>
+<text x="194" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Jun</text>
+<rect x="216" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="216" y="235" width="20" height="4" rx="3" fill="#ee732a"/>
+<text x="226" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">2</text>
+<text x="226" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Jul</text>
+<rect x="248" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<text x="258" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Aug</text>
+<rect x="280" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="280" y="233" width="20" height="6" rx="3" fill="#ee732a"/>
+<text x="290" y="223" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">4</text>
+<text x="290" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Sep</text>
+<rect x="312" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<text x="322" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Oct</text>
+<rect x="344" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<rect x="344" y="223" width="20" height="16" rx="3" fill="#ee732a"/>
+<text x="354" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#f6f7fa">11</text>
+<text x="354" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Nov</text>
+<rect x="376" y="155" width="20" height="84" rx="4" fill="#212732"/>
+<text x="386" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" font-weight="500" fill="#adb6c2">Dec</text>
+</svg>

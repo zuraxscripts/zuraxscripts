@@ -1,0 +1,37 @@
+name: Refresh profile statistics
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/stats.py'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'zuraxscripts/zuraxscripts' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Render public activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/stats.py
+      - name: Save updated cards
+        run: |
+          git add -- assets/activity.svg assets/projects.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub profile statistics"
+          git push

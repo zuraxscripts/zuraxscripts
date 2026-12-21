@@ -1,26 +1,41 @@
-# :wave: Hey there, I'm Zurax
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Zurax · Backend development and game servers">
+</p>
 
-I'm an **18-year-old computer enthusiast** and a passionate self-taught **backend developer** currently pursuing my education. I thrive on solving complex problems, experimenting with new technologies, and contributing to the open-source community. My journey as a developer is fueled by curiosity and a love for learning. :rocket:
+I'm **Zurax**, an 18-year-old student and self-taught backend developer from Slovakia. I build multiplayer systems and run the Linux servers they live on.
 
-### :wrench: What I Work With
-I specialize in backend development, with a strong focus on game development and server management. Here's a bit more about what I do:  
+Right now I'm working on **[Project Xanite](https://xanite.cz)**, a Mafia II Online roleplay server. I build the inventory and vehicle systems. If you give a friend your car keys tonight, they should still be able to start the engine tomorrow, even after a server restart.
 
-- :video_game: **FiveM Development:** I actively create and optimize resources for FiveM servers, including frameworks like ESX and QB(X).
-- :computer: **Programming Languages:** [`Lua`](https://lua.org), [`Python`](https://python.org), [`C++`](https://cplusplus.com/), [`JavaScript`](https://nodejs.org/),  
-- 🧰 **Frameworks & Tools:** Focused on open-source software, database design, and server-side optimization.  
-- :seedling: **Learning:** Continuously exploring new technologies, from AI enhancements for RolePlay servers to cloud services and modern frameworks.  
+## Selected projects
 
-### :bar_chart: Quick Statistics  
+| Project | What it does |
+| :--- | :--- |
+| **[m2o-mysql](https://github.com/zuraxscripts/m2o-mysql)** | Brings the oxmysql API to Mafia II Online scripts using Node.js and MySQL. |
+| **[hmp-panel](https://github.com/zuraxscripts/hmp-panel)** | Gives HappinessMP admins a live console, player controls and scheduled restarts in a web panel. |
+| **[zx_codes](https://github.com/zuraxscripts/zx_codes)** | Lets FiveM players redeem vouchers for cash and items on ESX servers. |
 
-<table>
-    <tr>
-        <td style="padding=0;width=50%;">
-            <img align="center" style="padding=0;" src="https://github-readme-stats.vercel.app/api?username=zuraxscripts&theme=transparent&title_color=FB8C00&text_color=ffffff&bg_color=151515&hide_border=true&hide_title=true&show_icons=true&count_private=true" alt="basic info" />
-        </td>
-    </tr>
-</table>  
+## GitHub activity
 
-### :speech_balloon: Get in Touch  
-If you’d like to collaborate, chat about open-source, or work together on FiveM projects, feel free to reach out!  zuraxdev#0000
+<p align="center">
+  <img src="assets/activity.svg" width="382" alt="My monthly commits, active days and longest streak over the past 12 calendar months">
+  <img src="assets/projects.svg" width="382" alt="Public repositories, stars, forks and primary languages by repository">
+</p>
 
-Thanks for visiting my profile! :rocket:  
+<details>
+<summary>How I count activity</summary>
+
+I count my commits on the default branches of my public, non-fork repositories, excluding this profile. The chart covers the current month and the previous 11 months. Days use UTC. Stars and forks are totals across those same projects. Each project with a detected primary language counts once in the language chart.
+
+</details>
+
+## Tools I use
+
+**Languages** &nbsp; `Lua` `JavaScript` `Python` `C++` `SQL`  
+**Multiplayer** &nbsp; `Mafia II Online` `FiveM` `ESX` `QBCore` `Qbox`  
+**Servers** &nbsp; `Linux` `Node.js` `MySQL` `Nginx` `Pterodactyl`
+
+---
+
+Working on a multiplayer project? Tell me what you’re building on Discord **`zuraxdev#0000`**.
+
+[Browse all repositories →](https://github.com/zuraxscripts?tab=repositories)
