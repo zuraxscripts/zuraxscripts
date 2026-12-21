@@ -26,4 +26,8 @@
   <a href="https://github.com/zuraxscripts?tab=repositories"><img width="780" src="assets/social.svg" alt="Discord · zuraxdev#0000 · Browse repositories"></a>
 </p>
 
+<p align="center">
+  <img width="260" src="assets/miata.gif">
+</p>
+
 <!-- Stats cover public non-fork projects excluding this profile, with commits by zuraxscripts on default branches. Calendar months and days use UTC. Brand icons from https://simpleicons.org/ -->
